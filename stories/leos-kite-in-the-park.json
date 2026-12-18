@@ -1,0 +1,266 @@
+{
+  "id": "leos-kite-in-the-park",
+  "version": 1,
+  "title": "Leo’s Kite in the Park",
+  "level": "little",
+  "premium": false,
+  "coverColor": "#FFE3B3",
+  "coverEmoji": "🪁",
+  "language": "en-US",
+  "author": "StoryNest",
+  "credits": [
+    {
+      "label": "Original story by StoryNest",
+      "license": "Text © StoryNest"
+    },
+    {
+      "label": "Illustrations composed from Microsoft Fluent Emoji",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://github.com/microsoft/fluentui-emoji"
+    }
+  ],
+  "pages": [
+    {
+      "text": "It was a windy day in the city park. Leo had a new yellow kite.",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.35,
+            "y": 0.74,
+            "size": 0.24
+          },
+          {
+            "emoji": "🪁",
+            "x": 0.65,
+            "y": 0.35,
+            "size": 0.18
+          }
+        ]
+      }
+    },
+    {
+      "text": "Leo ran and ran. But the kite fell down. Bump!",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.4,
+            "y": 0.74,
+            "size": 0.24
+          },
+          {
+            "emoji": "🪁",
+            "x": 0.72,
+            "y": 0.82,
+            "size": 0.14
+          }
+        ]
+      }
+    },
+    {
+      "text": "Rosie the rabbit hopped over. “Try again,” said Rosie. “Hold the string tight.”",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.3,
+            "y": 0.74,
+            "size": 0.24
+          },
+          {
+            "emoji": "🐰",
+            "x": 0.68,
+            "y": 0.8,
+            "size": 0.16,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "Leo tried again. The kite went up a little… and fell down again.",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.35,
+            "y": 0.74,
+            "size": 0.24
+          },
+          {
+            "emoji": "🪁",
+            "x": 0.6,
+            "y": 0.6,
+            "size": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "text": "Leo did not give up. He waited for a big gust of wind.",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.4,
+            "y": 0.74,
+            "size": 0.26
+          },
+          {
+            "emoji": "💨",
+            "x": 0.75,
+            "y": 0.4,
+            "size": 0.14
+          }
+        ]
+      }
+    },
+    {
+      "text": "Whoosh! Up, up, up went the kite, high above the trees!",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.3,
+            "y": 0.76,
+            "size": 0.22
+          },
+          {
+            "emoji": "🪁",
+            "x": 0.7,
+            "y": 0.2,
+            "size": 0.2
+          },
+          {
+            "emoji": "☁️",
+            "x": 0.4,
+            "y": 0.2,
+            "size": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "text": "“You did it!” cheered Rosie. Leo let Rosie hold the string too.",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.3,
+            "y": 0.74,
+            "size": 0.24
+          },
+          {
+            "emoji": "🐰",
+            "x": 0.6,
+            "y": 0.8,
+            "size": 0.16,
+            "flip": true
+          },
+          {
+            "emoji": "🪁",
+            "x": 0.78,
+            "y": 0.22,
+            "size": 0.16
+          }
+        ]
+      }
+    }
+  ],
+  "starWords": [
+    {
+      "word": "windy",
+      "meaning": "When the wind blows a lot.",
+      "example": "Hold your hat — it’s windy!",
+      "synonym": "breezy"
+    },
+    {
+      "word": "gust",
+      "meaning": "A sudden, strong puff of wind.",
+      "example": "A gust of wind blew the leaves away.",
+      "synonym": "blast"
+    },
+    {
+      "word": "string",
+      "meaning": "A long, thin rope.",
+      "example": "The balloon had a red string.",
+      "synonym": "cord"
+    }
+  ],
+  "moral": "What did we learn? If at first you don’t succeed, try, try again!",
+  "quiz": [
+    {
+      "type": "picture",
+      "prompt": "What did Leo fly in the park?",
+      "choices": [
+        {
+          "text": "A balloon",
+          "emoji": "🎈"
+        },
+        {
+          "text": "A kite",
+          "emoji": "🪁"
+        },
+        {
+          "text": "A plane",
+          "emoji": "✈️"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "type": "picture",
+      "prompt": "Who helped Leo?",
+      "choices": [
+        {
+          "text": "Rosie the rabbit",
+          "emoji": "🐰"
+        },
+        {
+          "text": "A duck",
+          "emoji": "🦆"
+        },
+        {
+          "text": "A dog",
+          "emoji": "🐶"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "type": "picture",
+      "prompt": "What does gust mean?",
+      "choices": [
+        {
+          "text": "A big wave",
+          "emoji": "🌊"
+        },
+        {
+          "text": "A tasty snack",
+          "emoji": "🍪"
+        },
+        {
+          "text": "A strong puff of wind",
+          "emoji": "💨"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

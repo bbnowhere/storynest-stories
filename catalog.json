@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-18T07:02:44Z",
+  "stories": [
+    {
+      "id": "leos-kite-in-the-park",
+      "title": "Leo’s Kite in the Park",
+      "level": "little",
+      "version": 1,
+      "premium": false,
+      "coverColor": "#FFE3B3",
+      "url": "stories/leos-kite-in-the-park.json",
+      "publishedDate": "2026-12-18",
+      "coverEmoji": "🪁"
+    },
+    {
+      "id": "great-school-garden",
+      "title": "The Great School Garden",
+      "level": "big",
+      "version": 1,
+      "premium": false,
+      "coverColor": "#D6F0C2",
+      "url": "stories/great-school-garden.json",
+      "publishedDate": "2026-12-18",
+      "coverEmoji": "🌻"
+    }
+  ]
+}

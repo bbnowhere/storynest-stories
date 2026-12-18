@@ -1,0 +1,68 @@
+{
+  "id": "my-new-story",
+  "version": 1,
+  "title": "My New Story",
+  "level": "little",
+  "premium": false,
+  "coverColor": "#FFD6A5",
+  "coverEmoji": "🦊",
+  "language": "en-US",
+  "author": "StoryNest",
+  "credits": [
+    { "label": "Original story by StoryNest", "license": "Text © StoryNest" },
+    { "label": "Illustrations composed from Microsoft Fluent Emoji", "author": "Microsoft", "license": "MIT", "url": "https://github.com/microsoft/fluentui-emoji" }
+  ],
+  "pages": [
+    {
+      "text": "Finn the fox lived at the edge of a quiet forest.",
+      "illustration": {
+        "type": "scene",
+        "background": "forest",
+        "elements": [
+          { "emoji": "🦊", "x": 0.4, "y": 0.72, "size": 0.3 },
+          { "emoji": "🌳", "x": 0.8, "y": 0.55, "size": 0.3 }
+        ]
+      }
+    },
+    {
+      "text": "One morning, Finn found a little lost rabbit. “Don’t worry,” said Finn. “I will help you.”",
+      "illustration": {
+        "type": "scene",
+        "background": "meadow",
+        "elements": [
+          { "emoji": "🦊", "x": 0.3, "y": 0.72, "size": 0.28 },
+          { "emoji": "🐰", "x": 0.68, "y": 0.76, "size": 0.2, "flip": true }
+        ]
+      }
+    },
+    {
+      "chapter": "Optional chapter heading (best for Big Reader)",
+      "text": "This page uses a picture file instead of an emoji scene. Put the image in story-publisher/images/ and refer to it with a relative path.",
+      "illustration": { "type": "image", "url": "images/my-new-story-3.png", "alt": "Finn and the rabbit walking home" }
+    }
+  ],
+  "starWords": [
+    { "word": "lost", "meaning": "Not knowing where you are.", "example": "The puppy was lost, so we helped it home.", "synonym": "missing" }
+  ],
+  "moral": "What did we learn? Helping someone who is lost is a kind thing to do.",
+  "quiz": [
+    {
+      "type": "picture",
+      "prompt": "Who did Finn help?",
+      "choices": [ { "text": "A rabbit", "emoji": "🐰" }, { "text": "A bear", "emoji": "🐻" }, { "text": "A duck", "emoji": "🦆" } ],
+      "answer": 0
+    },
+    {
+      "type": "meaning",
+      "prompt": "What does “lost” mean?",
+      "choices": [ { "text": "Not knowing where you are" }, { "text": "Very hungry" }, { "text": "Very happy" } ],
+      "answer": 0
+    },
+    {
+      "type": "fill",
+      "prompt": "The little rabbit was ___ in the forest.",
+      "choices": [ { "text": "lost" }, { "text": "singing" }, { "text": "purple" } ],
+      "answer": 0
+    }
+  ]
+}

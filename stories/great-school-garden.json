@@ -1,0 +1,444 @@
+{
+  "id": "great-school-garden",
+  "version": 1,
+  "title": "The Great School Garden",
+  "level": "big",
+  "premium": false,
+  "coverColor": "#D6F0C2",
+  "coverEmoji": "🌻",
+  "language": "en-US",
+  "author": "StoryNest",
+  "credits": [
+    {
+      "label": "Original story by StoryNest",
+      "license": "Text © StoryNest"
+    },
+    {
+      "label": "Illustrations composed from Microsoft Fluent Emoji",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://github.com/microsoft/fluentui-emoji"
+    }
+  ],
+  "pages": [
+    {
+      "chapter": "Chapter 1: A Dusty Patch",
+      "text": "At Maple Street School, there was a bare, dusty patch of ground behind the playground. Nothing grew there except a few stubborn weeds. One Monday, Ms. Rivera had an announcement. “Class,” she said, “this spring, we are going to turn that patch into a garden!”",
+      "illustration": {
+        "type": "scene",
+        "background": "school",
+        "elements": [
+          {
+            "emoji": "👩‍🏫",
+            "x": 0.3,
+            "y": 0.7,
+            "size": 0.26
+          },
+          {
+            "emoji": "🌱",
+            "x": 0.65,
+            "y": 0.74,
+            "size": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "text": "Lily wanted sunflowers. Max wanted tomatoes. Grace, who was new to the school, quietly said she wanted strawberries. Everyone had a different idea, and soon the whole class was talking at once. Ms. Rivera held up her hand. “A garden has room for lots of ideas,” she said, “if we work as a team.”",
+      "illustration": {
+        "type": "scene",
+        "background": "school",
+        "elements": [
+          {
+            "emoji": "👧",
+            "x": 0.2,
+            "y": 0.74,
+            "size": 0.2
+          },
+          {
+            "emoji": "👦",
+            "x": 0.42,
+            "y": 0.74,
+            "size": 0.2
+          },
+          {
+            "emoji": "👧",
+            "x": 0.64,
+            "y": 0.74,
+            "size": 0.2,
+            "flip": true
+          },
+          {
+            "emoji": "💬",
+            "x": 0.42,
+            "y": 0.4,
+            "size": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "text": "They made a plan. Max measured the beds with a long tape. Lily drew a map with colored pencils. Grace knew a lot about strawberries from her grandmother’s farm, so she explained how much sunlight they would need. Everyone was surprised — and very impressed.",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "📏",
+            "x": 0.25,
+            "y": 0.78,
+            "size": 0.12
+          },
+          {
+            "emoji": "🗺️",
+            "x": 0.5,
+            "y": 0.7,
+            "size": 0.16
+          },
+          {
+            "emoji": "🍓",
+            "x": 0.75,
+            "y": 0.76,
+            "size": 0.12
+          }
+        ]
+      }
+    },
+    {
+      "chapter": "Chapter 2: Hard Work",
+      "text": "Digging was hard work. The soil was dry and full of rocks. After an hour, Max flopped down on the grass. “This is impossible,” he groaned. Grace wiped her forehead and smiled. “My grandma says a garden grows one spadeful at a time.”",
+      "illustration": {
+        "type": "scene",
+        "background": "field",
+        "elements": [
+          {
+            "emoji": "👦",
+            "x": 0.3,
+            "y": 0.76,
+            "size": 0.22
+          },
+          {
+            "emoji": "🪨",
+            "x": 0.55,
+            "y": 0.84,
+            "size": 0.08
+          },
+          {
+            "emoji": "👧",
+            "x": 0.72,
+            "y": 0.72,
+            "size": 0.22,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "So they kept going, one spadeful at a time. They mixed in compost to make the soil rich, planted seeds in tidy rows and watered them every morning before class. They took turns, so nobody had to do it alone.",
+      "illustration": {
+        "type": "scene",
+        "background": "meadow",
+        "elements": [
+          {
+            "emoji": "🌱",
+            "x": 0.25,
+            "y": 0.82,
+            "size": 0.08
+          },
+          {
+            "emoji": "🌱",
+            "x": 0.4,
+            "y": 0.82,
+            "size": 0.08
+          },
+          {
+            "emoji": "🚿",
+            "x": 0.62,
+            "y": 0.6,
+            "size": 0.12
+          },
+          {
+            "emoji": "👧",
+            "x": 0.8,
+            "y": 0.74,
+            "size": 0.2,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "chapter": "Chapter 3: The Storm",
+      "text": "Then came a big storm. Rain lashed the windows, and the wind howled all night. In the morning, the little seedlings were flattened and muddy. Lily’s eyes filled with tears. Max kicked a pebble. Was all their hard work wasted?",
+      "illustration": {
+        "type": "scene",
+        "background": "school",
+        "elements": [
+          {
+            "emoji": "🌧️",
+            "x": 0.3,
+            "y": 0.3,
+            "size": 0.16
+          },
+          {
+            "emoji": "🌱",
+            "x": 0.6,
+            "y": 0.86,
+            "size": 0.08
+          },
+          {
+            "emoji": "👧",
+            "x": 0.8,
+            "y": 0.72,
+            "size": 0.2,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "Grace knelt down and gently lifted a seedling. “Look,” she said. “The roots are still strong.” The whole class worked together, propping up each plant with little sticks and string. It took all week, but they didn’t give up.",
+      "illustration": {
+        "type": "scene",
+        "background": "meadow",
+        "elements": [
+          {
+            "emoji": "👧",
+            "x": 0.3,
+            "y": 0.74,
+            "size": 0.22
+          },
+          {
+            "emoji": "🌱",
+            "x": 0.5,
+            "y": 0.82,
+            "size": 0.1
+          },
+          {
+            "emoji": "🪵",
+            "x": 0.6,
+            "y": 0.82,
+            "size": 0.08
+          },
+          {
+            "emoji": "👦",
+            "x": 0.78,
+            "y": 0.74,
+            "size": 0.2,
+            "flip": true
+          }
+        ]
+      }
+    },
+    {
+      "chapter": "Chapter 4: Harvest Day",
+      "text": "By June, the garden was bursting with color. Sunflowers stood taller than Ms. Rivera. Tomatoes glowed red on the vines, and tucked in the corner were rows of sweet, juicy strawberries.",
+      "illustration": {
+        "type": "scene",
+        "background": "meadow",
+        "elements": [
+          {
+            "emoji": "🌻",
+            "x": 0.2,
+            "y": 0.6,
+            "size": 0.24
+          },
+          {
+            "emoji": "🍅",
+            "x": 0.48,
+            "y": 0.74,
+            "size": 0.14
+          },
+          {
+            "emoji": "🍓",
+            "x": 0.68,
+            "y": 0.8,
+            "size": 0.12
+          },
+          {
+            "emoji": "🌻",
+            "x": 0.85,
+            "y": 0.56,
+            "size": 0.22
+          }
+        ]
+      }
+    },
+    {
+      "text": "On the last day of school, the class held a garden party for their families. Everyone tasted the strawberries. “These are the best I’ve ever had!” said Max. Grace beamed. She wasn’t the new girl anymore. She was a friend — and the class’s official Garden Expert.",
+      "illustration": {
+        "type": "scene",
+        "background": "park",
+        "elements": [
+          {
+            "emoji": "👧",
+            "x": 0.22,
+            "y": 0.74,
+            "size": 0.2
+          },
+          {
+            "emoji": "👦",
+            "x": 0.42,
+            "y": 0.74,
+            "size": 0.2
+          },
+          {
+            "emoji": "👧",
+            "x": 0.62,
+            "y": 0.74,
+            "size": 0.2,
+            "flip": true
+          },
+          {
+            "emoji": "🍓",
+            "x": 0.82,
+            "y": 0.7,
+            "size": 0.12
+          }
+        ]
+      }
+    }
+  ],
+  "starWords": [
+    {
+      "word": "announcement",
+      "meaning": "Important news told to a group.",
+      "example": "The principal made an announcement about the field trip.",
+      "synonym": "notice"
+    },
+    {
+      "word": "team",
+      "meaning": "A group of people working together.",
+      "example": "Our team built the tallest tower.",
+      "synonym": "group"
+    },
+    {
+      "word": "impressed",
+      "meaning": "Thinking someone did something really well.",
+      "example": "Dad was impressed by my drawing.",
+      "synonym": "amazed"
+    },
+    {
+      "word": "impossible",
+      "meaning": "Not able to happen or be done.",
+      "example": "It’s impossible to lick your own elbow!",
+      "synonym": "hopeless"
+    },
+    {
+      "word": "compost",
+      "meaning": "Old plants and food scraps that turn into rich soil.",
+      "example": "We put apple cores in the compost bin.",
+      "synonym": "fertilizer"
+    },
+    {
+      "word": "flattened",
+      "meaning": "Pressed down flat.",
+      "example": "The sandcastle was flattened by a wave.",
+      "synonym": "squashed"
+    },
+    {
+      "word": "beamed",
+      "meaning": "Smiled a big, happy smile.",
+      "example": "Ava beamed when she won the prize.",
+      "synonym": "grinned"
+    }
+  ],
+  "moral": "What did we learn? When we work as a team and don’t give up, amazing things can grow.",
+  "quiz": [
+    {
+      "type": "meaning",
+      "prompt": "What is “compost”?",
+      "choices": [
+        {
+          "text": "A rainstorm"
+        },
+        {
+          "text": "Old plants and scraps that become rich soil"
+        },
+        {
+          "text": "A kind of flower"
+        },
+        {
+          "text": "A school bus"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill",
+      "prompt": "After the storm, the seedlings were ___ and muddy.",
+      "choices": [
+        {
+          "text": "golden"
+        },
+        {
+          "text": "dancing"
+        },
+        {
+          "text": "flattened"
+        },
+        {
+          "text": "singing"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "type": "picture",
+      "prompt": "What fruit did Grace want to grow?",
+      "choices": [
+        {
+          "text": "Strawberries",
+          "emoji": "🍓"
+        },
+        {
+          "text": "Bananas",
+          "emoji": "🍌"
+        },
+        {
+          "text": "Pineapples",
+          "emoji": "🍍"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "type": "meaning",
+      "prompt": "If you are “impressed”, you think someone…",
+      "choices": [
+        {
+          "text": "is very sleepy"
+        },
+        {
+          "text": "is far away"
+        },
+        {
+          "text": "made a big mess"
+        },
+        {
+          "text": "did something really well"
+        }
+      ],
+      "answer": 3
+    },
+    {
+      "type": "fill",
+      "prompt": "Grace ___ when she became the class’s Garden Expert.",
+      "choices": [
+        {
+          "text": "froze"
+        },
+        {
+          "text": "beamed"
+        },
+        {
+          "text": "sneezed"
+        },
+        {
+          "text": "melted"
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}
