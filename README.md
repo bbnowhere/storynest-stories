@@ -37,7 +37,7 @@ story-publisher/
    export const STORY_BASE_URL = 'https://YOUR-USERNAME.github.io/storynest-stories/';
    ```
    (keep the trailing `/`). Your privacy policy is now at `…/storynest-stories/privacy.html`; use that URL in the Play Console.
-7. Edit `privacy.html` and replace `YOUR-SUPPORT-EMAIL@example.com` with a support address. Then commit and push.
+7. The support address in `privacy.html` is `support@talkinghands.co.in`. If it changes, edit it there, then commit and push.
 
 > The app only ever talks to `STORY_BASE_URL`. Catalog or image URLs pointing anywhere else are rejected.
 
